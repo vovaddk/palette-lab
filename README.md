@@ -37,6 +37,8 @@ you can paste straight into CSS, Tailwind v4, SCSS or a W3C design-tokens pipeli
 
 ![Dark preview with the role audit](docs/preview-dark.png)
 
+![Contrast matrix: every text step on every background step with its WCAG 2 ratio and pass level, and the selected pair scored in WCAG 2 and APCA](docs/contrast.png)
+
 ## How the scale is generated
 
 1. **Base curve.** Lightness runs from `L 0.985` (step 50) to `L 0.20` (step 950). Step names are treated as
